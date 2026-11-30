@@ -1,0 +1,70 @@
+Mini Maestro 0.5 · Les seize airs du SMK-37 Elite
+
+K2 parcourt cette liste dans l’ordre. Une étoile correspond au niveau découverte, deux au niveau intermédiaire et trois au niveau défi. Le boss final a quatre étoiles. K5 permet de ralentir chaque air. SEQ PLAY boucle sur tout le passage indiqué et ARP permet d’en écouter une phrase.
+
+ 1. ★    Frère Jacques — un tour du canon à une voix
+ 2. ★    Au clair de la lune — un couplet complet
+ 3. ★    Ode à la joie — le thème de Beethoven avec sa partie centrale
+ 4. ★★★  La Lettre à Élise — la bagatelle de Beethoven, adaptée à une voix
+ 5. ★★★  L’Entrée des gladiateurs — la montée chromatique et les quatre premières mesures du thème de cirque de Fučík
+ 6. ★★   The Entertainer — le premier thème du rag de Joplin, jusqu’à sa cadence
+ 7. ★    Ah ! vous dirai-je, maman — la mélodie entière, avec sa partie centrale et sa reprise
+ 8. ★    Sur le pont d’Avignon — refrain, couplet dansé et retour du refrain
+ 9. ★    Jingle Bells — les deux parties du refrain de Pierpont
+10. ★    Oh! Susanna — couplet et refrain de Foster
+11. ★    Drunken Sailor — couplet et refrain du chant de marins
+12. ★★   Dans l’antre du roi de la montagne — la marche de Grieg, son second motif et une reprise avec cadence
+13. ★★   Sur les flots (Sobre las olas) — seize mesures du thème de valse de Rosas
+14. ★★   Le French cancan — le refrain du Galop infernal d’Offenbach
+15. ★★★  Guillaume Tell — le thème de la cavalerie du finale de l’ouverture de Rossini
+16. ★★★★ Le Vol du bourdon — l’interlude entier à une voix, avec sa reprise et sa coda. 120 BPM, 31 phrases, environ 1 min 53 s.
+
+Références musicales
+
+Les arrangements se jouent à une main dans la tessiture du clavier. Le firmware conserve les hauteurs et les durées. Le synthétiseur intégré produit chaque son pendant le jeu. Les références ci-dessous identifient les mélodies historiques et les éditions publiques consultées. Les licences des composants logiciels figurent dans LISEZ-MOI.txt et dans les dossiers correspondants.
+
+Frère Jacques, Au clair de la lune et Sur le pont d’Avignon — airs traditionnels. Voir les mélodies du recueil Vieilles chansons et rondes pour les petits enfants, illustré par Boutet de Monvel, accompagnements de Charles-Marie Widor.
+https://fr.wikisource.org/wiki/Livre:Vieilles_chansons_et_rondes_pour_les_petits_enfants,_1931.djvu
+https://fr.wikisource.org/wiki/Vieilles_chansons_et_rondes_pour_les_petits_enfants/Le_Pont_d%E2%80%99Avignon
+
+Ode à la joie — Ludwig van Beethoven. Pour le pont, ligne de soprano de l’édition Mutopia de Peter Chubb, indiquée domaine public.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=528
+
+La Lettre à Élise — Ludwig van Beethoven, WoO 59. Réduction de l’édition OpenScore, diffusée sous CC0.
+https://musescore.com/openscore/scores/4053926
+https://github.com/sightreader/sheet-music/blob/master/Beethoven%20-%20Bagatelle%20No.%2025%20%28Fur%20Elise%29.musicxml
+
+L’Entrée des gladiateurs — Julius Fučík, op. 68. Mélodie de la marche. Édition pour piano de Carl Fischer, 1903, collection Levy de Johns Hopkins.
+https://levysheetmusic.mse.jhu.edu/collection/173/016
+
+The Entertainer — Scott Joplin, 1902. Édition Mutopia fondée sur l’édition originale et indiquée domaine public.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263
+
+Ah ! vous dirai-je, maman — mélodie traditionnelle française. Elle figure comme thème des variations K. 265 de Mozart. La Morgan Library conserve un manuscrit du thème.
+https://www.themorgan.org/exhibitions/online/mozart/418
+
+Jingle Bells — James Lord Pierpont. Adaptation instrumentale du refrain traditionnel. Pour l’histoire de The One Horse Open Sleigh, voir la Library of Congress. La version familière est également disponible au projet Gutenberg.
+https://blogs.loc.gov/music/2010/12/jingle-bells/
+https://www.gutenberg.org/ebooks/10535
+
+Oh! Susanna — Stephen Foster. Mélodie du XIXe siècle. Partition américaine de 1848 conservée à la Library of Congress.
+https://tile.loc.gov/storage-services/public/music/mussm2-sm1848-440920/mussm2-sm1848-440920.pdf
+
+Drunken Sailor — chant de travail traditionnel. Il figure dans English Folk-Chanteys recueillis par Cecil J. Sharp, 1914.
+https://www.themorgan.org/music-manuscripts-and-printed-music/311676
+
+Dans l’antre du roi de la montagne — Edvard Grieg, Peer Gynt, op. 46 nº 4. Réduction des motifs du piano de Grieg, édition Mutopia indiquée domaine public.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888
+
+Sur les flots — Juventino Rosas, Sobre las olas. Thème de la valse instrumentale mexicaine. Édition ancienne pour piano de la Morgan Library.
+https://www.themorgan.org/music-manuscripts-and-printed-music/114029
+
+Le French cancan — Jacques Offenbach, Galop infernal d’Orphée aux enfers, 1858. Refrain instrumental.
+https://imslp.org/wiki/Orph%C3%A9e_aux_enfers_(Offenbach,_Jacques)
+
+Guillaume Tell — Gioachino Rossini, 1829. Thème de l’Allegro vivace qui clôt l’ouverture.
+https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioachino)
+
+Le Vol du bourdon — Nikolaï Rimski-Korsakov, interlude du Conte du tsar Saltan. Adaptation en mi mineur de la réduction pour piano Noctave diffusée sous CC0 1.0. Elle suit la ligne rapide quand elle passe d’une main à l’autre, reprend les deux fins écrites et déplace certains passages d’une octave pour les jouer sur les 37 touches. Un seul appui suffit pour chaque note.
+https://noctavepiano.com/en/sheet-music/rimski-vol-du-bourdon/
+https://creativecommons.org/publicdomain/zero/1.0/

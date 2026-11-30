@@ -1,0 +1,54 @@
+Mini Maestro 0.5 · SMK-37 Elite
+
+Cette édition est un programme autonome d’apprentissage. Ses seize airs se jouent dans les quatre modes Jeu libre, À l’oreille, Lucioles et En rythme. L’écran dessine les 37 touches de Do3 à Do6. En mode Lucioles, une touche verte indique la note attendue. En lecture, elle indique la note entendue.
+
+Les seize airs, leur difficulté, les passages proposés et les références musicales figurent dans REPERTOIRE.txt. Le Vol du bourdon se trouve en dernière position. Depuis Frère Jacques, un cran de K2 vers la gauche y mène directement. Les seize morceaux de la version 0.4 gardent leur identifiant de favori.
+
+Installation et premier essai
+
+Un utilisateur a confirmé le fonctionnement de la version 0.4 sur son SMK-37 Elite. La version 0.5, vérifiée sur Mac, change la langue au démarrage. Dans M-Flasher, conserve une sauvegarde complète de ton clavier et vérifie que le modèle affiché est SMK-37 Elite. Le fichier de cette version porte l’identité SMK-37 Elite_58105.
+Guide de sauvegarde et de restauration de M-Flasher
+https://jvitkauskas.github.io/m-apps/flasher/guide/
+Paquet usine Elite V016 de M-VAVE
+https://github.com/m-vave/smk37_open/blob/main/sdk/firmware/SMK37-Elite-V16.fwsc
+
+Mini Maestro démarre en anglais à chaque mise sous tension. Le premier air est « Are You Sleeping? » (Frère Jacques), en mode « Fireflies » (Lucioles). Appuie sur GLOBE pour passer au français. La première note est C4 (Do4), le deuxième Do en partant de la gauche. Joue-la pour passer à Ré4. SEQ PLAY lance ou arrête la lecture complète en boucle. Cette édition remplace les fonctions ordinaires du micrologiciel d’usine par le mode d’apprentissage. L’audio du synthétiseur est destiné aux sorties de l’instrument. Le port USB sert notamment aux mises à jour. Le contrôle MIDI général et la liaison Bluetooth du firmware d’usine ne font pas partie de cette version.
+
+Commandes
+
+K1           Volume général. Le réglage de 0 à 100 % figure en bas de l’écran de jeu. En tournant K1, une jauge s’affiche pendant deux secondes après le dernier cran.
+K2 / PATCH   Choisir un air / passer à l’air suivant
+K3           Accompagnement solo, basse ou basse et batterie
+K4           Son piano, carillon, marimba ou synthé
+K5           Tempo, de 30 à 240 BPM
+SCALE        Mode suivant et fiche d’aide. Joue une note pour commencer
+GLOBE        Français / anglais
+BT           Ajouter ou retirer le morceau des favoris
+FX           Activer ou couper le métronome
+SEQ PLAY     Écouter l’air en boucle / arrêter
+ARP          Écouter la phrase / arrêter
+SEQ          Phrase suivante
+SEQ REC      Recommencer la phrase, ou l’air s’il est terminé
+
+Les commandes disponibles varient entre le panneau du simulateur et celui de l’Elite. Les commandes de jeu non affectées affichent leur nom et « Sans fonction ». Les pads, roues et curseurs n’ont pas de fonction musicale dans cette version.
+
+Compiler sur un Mac Apple Silicon
+
+Télécharger et extraire la distribution macos-arm64 de pi32v2-llvm 23.1.6-2.
+https://github.com/jvitkauskas/pi32v2-llvm/releases/tag/pi32v2-23.1.6-2
+SHA-256 de l’archive du compilateur
+15fec313f90cfe15d8eb5e897059e2c679c844393c579f8b65b34567f4c2f513
+
+Depuis le dossier de ces sources, avec Python 3 et le dossier du compilateur extrait à côté de celui-ci, lancer
+python3 build.py --toolchain ../pi32v2-llvm-23.1.6-2-macos-arm64
+
+Le fichier .fwsc est produit dans build/. Les tests de la leçon et de son stockage tournent sur le Mac avec
+sh tests/run.sh
+
+Origines des composants
+
+Le code des leçons se trouve dans lesson/. Le port utilise les pilotes SMK-37 de M. Geisler et la plateforme Felucca/SLOOP adaptée par OberVave. La version exacte est 3d7a9c28784d10eced5b33732ff8c2ba61a67a0f. Le pilote de clavier a été adapté pour recueillir les appuis brefs sur les 37 touches. Le stockage propre à OberVave a été remplacé par deux secteurs dédiés aux favoris, écrits sur demande. Le chargeur OTA Elite est repris à l’identique du paquet Elite de cette révision. Le code source du chargeur est inclus dans board/loader. Pour la construction amont de ce composant, voir tools/build.py dans cette même révision.
+https://github.com/zvenson/obervave/tree/3d7a9c28784d10eced5b33732ff8c2ba61a67a0f
+https://github.com/genkigenki/fm1-to-smk37
+
+Les composants Felucca/OberVave relèvent de GPL-3.0, avec leurs avis dans les fichiers et LICENSE. Les trois ressources AC79 de JieLi (uboot.boot, cfg_tool.bin et eq_cfg_hw.bin) proviennent du paquet de référence, avec contrôle des empreintes AC79NN_SDK_V1.2.1. Voir assets/LICENSE-AC79.txt. Copyright Zhuhai JieLi Technology Co., Ltd. La police bitmap de la plateforme dérive de Terminus. Ses avis sont dans board/gen/. Les arrangements des chansons sont ceux du projet personnel Mini Maestro.

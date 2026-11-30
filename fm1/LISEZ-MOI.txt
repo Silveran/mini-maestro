@@ -1,0 +1,32 @@
+Mini Maestro 0.5 · M-VAVE FM-1
+
+Firmware d’apprentissage pour les 27 touches du FM-1. La langue initiale est l’anglais. Le bouton GLO alterne entre l’anglais et le français. Les 16 airs et les sources des arrangements figurent dans REPERTOIRE.txt.
+
+Premier essai
+Après le logo, la touche Do4 s’allume pour Frère Jacques (Are You Sleeping?). En mode Lucioles (Fireflies), joue-la pour allumer Ré4. PLAY lance ou arrête la démonstration en boucle. Un cran de SELECT à gauche depuis Frère Jacques sélectionne Le Vol du bourdon.
+
+Commandes
+SELECT ou HOME   Choisir un air ou passer au suivant
+PRESETS          Piano, carillon, marimba ou synthé
+ALGORITHM        Solo, basse ou basse et batterie
+K1               Tempo de l’air sélectionné, de 30 à 240 BPM
+MASTER           Volume. L’écran affiche la position du potentiomètre en pourcentage
+SCL              Mode suivant et explication à l’écran
+SAVE             Ajouter ou retirer l’air des favoris
+FX               Métronome
+ARP              Écouter la phrase en cours
+SEQ              Phrase suivante
+REC              Recommencer la phrase ou l’air une fois terminé
+
+Installation et compilation
+Le fichier Mini Maestro 0.5 - FM-1.fwsc est destiné au M-VAVE FM-1. Mini Maestro remplace le programme de synthèse et les commandes d’origine. Avant installation, conserve une sauvegarde de ton FM-1 et suis la procédure de mise à jour adaptée à l’appareil. Cette compilation a été testée sur Mac dans le simulateur et par relecture du paquet. L’essai sur FM-1 physique reste à effectuer.
+
+Le fichier Mini Maestro.zip est le projet éditable. Dans FM-1 Studio, charge-le avec LOAD dans PROJECT. COMPILE lance le simulateur. DOWNLOAD dans FIRMWARE fabrique le .fwsc. Le nom du projet doit rester « Mini Maestro » pour que le compilateur produise la même identité FM-1_58100.
+https://fm1studio.com/
+https://github.com/TimSamshuijzen/fm1studiocom/blob/04ea4e57fdf708c5b25a0d41f879902d4e05c779/firmware/README.md
+
+Sources et licences
+Mini Maestro et l’adaptateur de FM-1 Studio sont distribués sous GPL-3.0-only. Voir COPYING.txt. La plateforme fm1-base et son chargeur felucca-bsp sont ceux intégrés par FM-1 Studio. Les ressources du SDK JieLi et la police Barlow conservent leurs licences. Les avis fournis par la plateforme sont dans THIRD-PARTY.txt.
+https://github.com/TimSamshuijzen/fm1studiocom/tree/04ea4e57fdf708c5b25a0d41f879902d4e05c779
+https://github.com/charlesvestal/fm1-base/tree/c8e05997ce970875038156d2bbd69e712eac1543
+https://github.com/hugelton/felucca-bsp/tree/18eadadb8c364abd026accd2b1ea1c14ca347f06

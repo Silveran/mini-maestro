@@ -10,6 +10,7 @@
   "smk37": {
     "what": "A piano tutor for the SMK-37 Elite. Learn 16 tunes one phrase at a time. Follow the highlighted key on screen, play by ear, or tap any key to set the rhythm. Four modes, adjustable tempo, English and French.",
     "image": "docs/mini-maestro-elite.png",
-    "guide": "https://github.com/Silveran/mini-maestro#play-your-first-tune"
+    "guide": "https://github.com/Silveran/mini-maestro#play-your-first-tune",
+    "install": "https://github.com/Silveran/mini-maestro#install-on-the-smk-37-elite"
   }
 }

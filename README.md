@@ -8,10 +8,14 @@ Choose the firmware for the exact model printed on your instrument. Back up your
 
 | Instrument | Firmware | Source and build instructions | Testing |
 | --- | --- | --- | --- |
-| SMK-37 Elite (37 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-smk37-elite.fwsc) | [Elite source archive](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini-Maestro-0.5-Elite-sources.zip) | Version 0.4 was reported working on a physical Elite. Version 0.5 changes the startup language and was tested on Mac. |
+| SMK-37 Elite (37 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-smk37-elite.fwsc) | [Elite source archive](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini-Maestro-0.5-Elite-sources.zip) | Version 0.5 was tested on a physical SMK-37 Elite, including switching back to another firmware. |
 | FM-1 (27 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-fm1.fwsc) | [FM-1 Studio project](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini%20Maestro.zip) | Tested in the FM-1 Studio simulator. Physical FM-1 testing is pending. |
 
 Each package was checked with the M-Flasher package reader. The Elite package identifies as `SMK-37 Elite_58105` and the FM-1 package as `FM-1_58100`. To try the FM-1 version in a browser, load **Mini Maestro.zip** in the Project panel of [FM-1 Studio](https://fm1studio.com/) and select **Compile**.
+
+## Install on the SMK-37 Elite
+
+Download the SMK-37 Elite .fwsc from the table above and load it in M-Flasher for your SMK-37 Elite. You can browse the [Elite sources](smk37-elite/) and [FM-1 sources](fm1/) here.
 
 ## Play your first tune
 

@@ -12,5 +12,6 @@
     "image": "docs/mini-maestro-elite.png",
     "guide": "https://github.com/Silveran/mini-maestro#play-your-first-tune",
     "install": "https://github.com/Silveran/mini-maestro#install-on-the-smk-37-elite"
-  }
+  },
+  "verify": "hub-71289425"
 }

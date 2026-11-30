@@ -1,2 +1,33 @@
-# mini-maestro
-Learn familiar melodies on the M-VAVE SMK-37 Elite and FM-1. Mini Maestro offers 16 tunes, four play modes, and guided practice in English and French.
+# Mini Maestro
+
+Mini Maestro turns the M-VAVE SMK-37 Elite or FM-1 into a piano tutor. Pick one of 16 familiar melodies, listen to it, then try it one phrase at a time. The interface starts in English and can switch to French.
+
+## Download version 0.5
+
+Choose the firmware for the exact model printed on your instrument. Back up your current firmware before installing. Mini Maestro replaces the factory playing modes.
+
+| Instrument | Firmware | Source and build instructions | Testing |
+| --- | --- | --- | --- |
+| SMK-37 Elite (37 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-smk37-elite.fwsc) | [Elite source archive](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini-Maestro-0.5-Elite-sources.zip) | Version 0.4 was reported working on a physical Elite. Version 0.5 changes the startup language and was tested on Mac. |
+| FM-1 (27 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-fm1.fwsc) | [FM-1 Studio project](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini%20Maestro.zip) | Tested in the FM-1 Studio simulator. Physical FM-1 testing is pending. |
+
+Each package was checked with the M-Flasher package reader. The Elite package identifies as `SMK-37 Elite_58105` and the FM-1 package as `FM-1_58100`. To try the FM-1 version in a browser, load **Mini Maestro.zip** in the Project panel of [FM-1 Studio](https://fm1studio.com/) and select **Compile**.
+
+## Play your first tune
+
+The first tune is *Are You Sleeping?* (*Frère Jacques*), in **Fireflies** mode. On the Elite, follow the green key on the screen. On the FM-1, follow the illuminated key on the instrument. PLAY demonstrates the tune on repeat and ARP plays the current phrase.
+
+| Mode | How it works |
+| --- | --- |
+| Free Play | Play from memory. Every key sounds as played. |
+| By Ear | Hear every attempt. The tune waits for the correct note and the screen shows a retry prompt after a miss. |
+| Fireflies | Follow the indicated key. Other keys stay silent until you find it. |
+| In Rhythm | Tap any key to play the next melody note. You set the rhythm. |
+
+On the Elite, **K2** selects a tune, **K5** sets the tempo, **SCALE** selects a mode, and **GLOBE** switches language. On the FM-1, use **SELECT**, **K1**, **SCL**, and **GLO** respectively. One click to the left from the first tune selects *Flight of the Bumblebee*, the four-star challenge.
+
+## Music, sources and credits
+
+Both source archives contain the 16-song catalogue, credits for the arrangements and build instructions. Mini Maestro is an independent project distributed under [GPL-3.0-only](LICENSE). Third-party components retain their own licenses. The FM-1 archive includes THIRD-PARTY.txt. The Elite archive includes the JieLi and Terminus notices.
+
+The Elite uses the Felucca/SLOOP hardware platform and the OberVave SMK-37 port. The updater in the Elite archive comes from [this exact OberVave revision](https://github.com/zvenson/obervave/tree/3d7a9c28784d10eced5b33732ff8c2ba61a67a0f). Its [loader build script](https://github.com/zvenson/obervave/blob/3d7a9c28784d10eced5b33732ff8c2ba61a67a0f/tools/build.py) and [platform credits](Elite-platform-credits.md) document how to rebuild it and who contributed the hardware support.

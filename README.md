@@ -1,8 +1,10 @@
 # Mini Maestro
 
+**[▶ Play the FM-1 simulator in your browser](https://silveran.github.io/mini-maestro/)**
+
 Mini Maestro turns the M-VAVE SMK-37 Elite or FM-1 into a piano tutor. Pick one of 16 familiar melodies, listen to it, then try it one phrase at a time. The interface starts in English and can switch to French.
 
-[Play Mini Maestro in your browser](https://silveran.github.io/mini-maestro/). Select **Start playing** and tap the glowing key. The demo uses the FM-1 Studio front panel. Drag SELECT to change tunes, tap SCL to change modes, or press PLAY/STOP to hear the tune in a loop.
+Select **Start playing** and follow the glowing keys on the virtual FM-1. Drag **SELECT** to change tunes, tap **SCL** to change modes, or press **PLAY/STOP** to hear the tune in a loop.
 
 ## Download version 0.5
 
@@ -13,7 +15,7 @@ Choose the firmware for the exact model printed on your instrument. Back up your
 | SMK-37 Elite (37 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-smk37-elite.fwsc) | [Elite source archive](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini-Maestro-0.5-Elite-sources.zip) | Version 0.5 was tested on a physical SMK-37 Elite, including switching back to another firmware. |
 | FM-1 (27 keys) | [Download firmware](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/mini-maestro-0.5-fm1.fwsc) | [FM-1 Studio project](https://github.com/Silveran/mini-maestro/raw/refs/heads/main/Mini%20Maestro.zip) | Tested in the FM-1 Studio simulator. Physical FM-1 testing is pending. |
 
-Each package was checked with the M-Flasher package reader. The Elite package identifies as `SMK-37 Elite_58105` and the FM-1 package as `FM-1_58100`. To try the FM-1 version in a browser, load **Mini Maestro.zip** in the Project panel of [FM-1 Studio](https://fm1studio.com/) and select **Compile**.
+Each package was checked with the M-Flasher package reader. The Elite package identifies as `SMK-37 Elite_58105` and the FM-1 package as `FM-1_58100`. To edit and recompile the FM-1 project yourself, load **Mini Maestro.zip** in the Project panel of [FM-1 Studio](https://fm1studio.com/) and select **Compile**.
 
 ## Install on the SMK-37 Elite
 

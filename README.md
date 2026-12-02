@@ -4,6 +4,8 @@
 
 Mini Maestro turns the M-VAVE SMK-37 Elite or FM-1 into a piano tutor. Pick one of 16 familiar melodies, listen to it, then try it one phrase at a time. The interface starts in English and can switch to French.
 
+[![Mini Maestro on the virtual FM-1, with Jingle Bells selected and the E key lit in Fireflies mode.](media/fm1-simulator.png)](https://silveran.github.io/mini-maestro/)
+
 Select **Start playing** and follow the glowing keys on the virtual FM-1. Drag **SELECT** to change tunes, tap **SCL** to change modes, or press **PLAY/STOP** to hear the tune in a loop.
 
 ## Download version 0.5
@@ -25,12 +27,18 @@ Download the SMK-37 Elite .fwsc from the table above and load it in M-Flasher fo
 
 The first tune is *Are You Sleeping?* (*Frère Jacques*), in **Fireflies** mode. On the Elite, follow the green key on the screen. On the FM-1, follow the illuminated key on the instrument. PLAY demonstrates the tune on repeat and ARP plays the current phrase.
 
+![SMK-37 Elite display showing Jingle Bells in Fireflies mode, the note E, and the next key highlighted on the on-screen keyboard.](docs/mini-maestro-elite.png)
+
 | Mode | How it works |
 | --- | --- |
 | Free Play | Play from memory. Every key sounds as played. |
 | By Ear | Hear every attempt. The tune waits for the correct note and the screen shows a retry prompt after a miss. |
 | Fireflies | Follow the indicated key. Other keys stay silent until you find it. |
 | In Rhythm | Tap any key to play the next melody note. You set the rhythm. |
+
+Try **In Rhythm** with *Jingle Bells*. Tap C4 eleven times to play the opening phrase. Watch how the melody changes while your finger stays on the same key.
+
+[![Eleven taps on C4 play E E E, E E E, then E G C D E in the first phrase of Jingle Bells.](media/jingle-bells-one-key.gif)](https://silveran.github.io/mini-maestro/)
 
 On the Elite, **K2** selects a tune, **K5** sets the tempo, **SCALE** selects a mode, and **GLOBE** switches language. On the FM-1, use **SELECT**, **K1**, **SCL**, and **GLO** respectively. One click to the left from the first tune selects *Flight of the Bumblebee*, the four-star challenge.
 

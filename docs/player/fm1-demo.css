@@ -1,0 +1,186 @@
+:root {
+  color-scheme: light;
+  --text: #152e32;
+  --paper: #f5f0e2;
+  --font-mono: ui-monospace, Menlo, monospace;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: "DM Sans", "Avenir Next", Arial, sans-serif;
+}
+main {
+  width: min(calc(100% - 32px), 920px);
+  margin: clamp(12px, 3vh, 32px) auto;
+}
+header,
+footer,
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+header {
+  justify-content: space-between;
+  margin: 0 6px 14px;
+}
+.eyebrow {
+  font-size: 0.77rem;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+  margin: 0 0 5px;
+  color: #367563;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: "Bricolage Grotesque", "Avenir Next", Arial, sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  letter-spacing: -0.055em;
+  line-height: 1;
+  margin: 0;
+  font-weight: 750;
+}
+.firefly {
+  width: clamp(64px, 12vw, 110px);
+  height: auto;
+  object-fit: cover;
+  border: 3px solid #fff9e7;
+  transform: rotate(4deg);
+  box-shadow: 1px 3px 0 #b6ad91;
+}
+.toolbar {
+  margin: 16px 3px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+button,
+select {
+  font: inherit;
+}
+#start {
+  min-height: 43px;
+  background: #1f594a;
+  color: #fff9e6;
+  font-weight: 700;
+  border: 0;
+  border-radius: 7px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+#status {
+  font-size: 0.9rem;
+  flex: 1;
+}
+#song-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+select {
+  max-width: 230px;
+  min-height: 35px;
+  font-size: 0.81rem;
+  border: 1px solid #9fa997;
+  color: #183036;
+  border-radius: 6px;
+  background: #fffcf2;
+  padding: 3px 6px;
+}
+.simulator {
+  filter: drop-shadow(0 6px 5px #20353536);
+  user-select: none;
+  -webkit-user-select: none;
+}
+#screen {
+  image-rendering: pixelated;
+  pointer-events: none;
+  background: #09202e url("../mini-maestro.png") center / 100% 100% no-repeat;
+}
+#panel text {
+  user-select: none;
+}
+#panel .note[data-lit="true"] {
+  --lit: #acffda;
+}
+.key:focus-visible .cap,
+.knob:focus-visible .ring {
+  stroke: #df951f;
+  stroke-width: 4;
+}
+a:focus-visible,
+select:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #bd8225;
+  outline-offset: 3px;
+}
+details {
+  margin: 16px 4px 14px;
+  font-size: 0.9rem;
+}
+summary {
+  cursor: pointer;
+  width: fit-content;
+  font-weight: 650;
+}
+details p {
+  max-width: 72ch;
+  line-height: 1.55;
+}
+footer {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #d5cfbf;
+  padding-top: 12px;
+  color: #46605c;
+  font-size: 0.81rem;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 600px) {
+  main {
+    width: calc(100% - 16px);
+  }
+  header {
+    margin-right: 8px;
+  }
+  .toolbar {
+    margin: 12px 3px;
+    gap: 7px;
+  }
+  #status {
+    min-width: 120px;
+    font-size: 0.82rem;
+  }
+  select {
+    max-width: 70vw;
+  }
+  #song-label {
+    flex-basis: 100%;
+  }
+  footer {
+    gap: 7px;
+  }
+}

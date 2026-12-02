@@ -16,5 +16,6 @@
   "verify": "hub-71289425",
   "devices": [
     "m-vave-smk-37-elite"
-  ]
+  ],
+  "play": "https://silveran.github.io/mini-maestro/"
 }

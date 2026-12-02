@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#15343b" />
+    <meta
+      name="description"
+      content="Play Mini Maestro in your browser. Try 16 familiar tunes on a simulated FM-1 with guided keys and sound."
+    />
+    <title>Mini Maestro · Play the FM-1</title>
+    <link rel="icon" href="mini-maestro.png" />
+    <link rel="stylesheet" href="player/demo.css" />
+    <script type="module" src="player/demo.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p
+            class="eyebrow"
+            data-en="FM-1 piano simulator"
+            data-fr="Simulateur de piano FM-1"
+          >
+            FM-1 piano simulator
+          </p>
+          <h1>Mini Maestro</h1>
+          <p
+            id="subtitle"
+            data-en="Sixteen tunes to play, one note at a time."
+            data-fr="Seize airs à jouer, une note à la fois."
+          >
+            Sixteen tunes to play, one note at a time.
+          </p>
+        </div>
+        <img
+          class="firefly"
+          src="player/firefly.webp"
+          width="146"
+          height="135"
+          alt=""
+        />
+      </header>
+      <section class="instrument" aria-label="FM-1">
+        <div class="deck">
+          <div class="display">
+            <canvas
+              id="screen"
+              width="240"
+              height="240"
+              aria-label="FM-1 LCD"
+            ></canvas>
+          </div>
+          <div class="controls">
+            <fieldset disabled id="settings">
+              <label for="song" data-en="Tune" data-fr="Morceau">Tune</label>
+              <select id="song"></select>
+              <div class="duo">
+                <div>
+                  <label for="mode" data-en="Play mode" data-fr="Mode de jeu"
+                    >Play mode</label
+                  ><button id="mode" type="button">Fireflies ↻</button>
+                </div>
+                <div>
+                  <span class="label" id="tempoLabel">Tempo</span>
+                  <div class="tempo" role="group" aria-labelledby="tempoLabel">
+                    <button id="slower" type="button" aria-label="−5 BPM">
+                      −</button
+                    ><output id="tempo">86</output
+                    ><button id="faster" type="button" aria-label="+5 BPM">
+                      +
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+            <div class="actions">
+              <button type="button" id="start" class="primary">
+                ▶ Start playing
+              </button>
+              <button type="button" id="listen" class="primary" hidden>
+                ▶ Listen to tune
+              </button>
+              <button
+                type="button"
+                id="language"
+                disabled
+                aria-label="Français / English"
+              >
+                EN / FR
+              </button>
+            </div>
+            <p id="hint" role="status">
+              Start playing, then tap the glowing key.
+            </p>
+          </div>
+        </div>
+        <span class="sr-only" aria-live="polite" id="next-note"></span>
+        <div id="keys" role="group" aria-label="Piano, F3–G5"></div>
+        <details id="more">
+          <summary data-en="More controls" data-fr="Autres commandes">
+            More controls
+          </summary>
+          <fieldset disabled id="extra">
+            <button
+              type="button"
+              data-key="10"
+              data-en="Hear phrase"
+              data-fr="Écouter la phrase"
+            >
+              Hear phrase
+            </button>
+            <button
+              type="button"
+              data-key="13"
+              data-en="Restart phrase"
+              data-fr="Rejouer la phrase"
+            >
+              Restart phrase
+            </button>
+            <button
+              type="button"
+              data-key="11"
+              data-en="Next phrase"
+              data-fr="Phrase suivante"
+            >
+              Next phrase
+            </button>
+            <button
+              type="button"
+              data-key="2"
+              data-en="Metronome"
+              data-fr="Métronome"
+            >
+              Metronome
+            </button>
+            <button
+              type="button"
+              data-encoder="6"
+              data-en="Change sound"
+              data-fr="Changer de son"
+            >
+              Change sound
+            </button>
+            <button
+              type="button"
+              data-encoder="1"
+              data-en="Accompaniment"
+              data-fr="Accompagnement"
+            >
+              Accompaniment
+            </button>
+            <label for="volume">Volume</label
+            ><input id="volume" type="range" min="0" max="1023" value="760" />
+          </fieldset>
+        </details>
+      </section>
+      <footer>
+        <span
+          ><a
+            href="https://github.com/Silveran/mini-maestro"
+            data-en="Firmware &amp; source"
+            data-fr="Firmware et sources"
+            >Firmware &amp; source</a
+          >
+          · Silveran</span
+        ><span
+          ><span data-en="Simulator engine" data-fr="Moteur du simulateur"
+            >Simulator engine</span
+          >
+          ·
+          <a href="https://github.com/TimSamshuijzen/fm1studiocom"
+            >FM-1 Studio</a
+          ></span
+        >
+      </footer>
+      <noscript>Enable JavaScript to play the FM-1 simulator.</noscript>
+    </main>
+  </body>
+</html>

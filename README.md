@@ -2,6 +2,8 @@
 
 Mini Maestro turns the M-VAVE SMK-37 Elite or FM-1 into a piano tutor. Pick one of 16 familiar melodies, listen to it, then try it one phrase at a time. The interface starts in English and can switch to French.
 
+[Play Mini Maestro in your browser](https://silveran.github.io/mini-maestro/). Select **Start playing** and tap the glowing key. This demo runs the FM-1 edition.
+
 ## Download version 0.5
 
 Choose the firmware for the exact model printed on your instrument. Back up your current firmware before installing. Mini Maestro replaces the factory playing modes.
@@ -35,3 +37,18 @@ On the Elite, **K2** selects a tune, **K5** sets the tempo, **SCALE** selects a 
 Both source archives contain the 16-song catalogue, credits for the arrangements and build instructions. Mini Maestro is an independent project distributed under [GPL-3.0-only](LICENSE). Third-party components retain their own licenses. The FM-1 archive includes THIRD-PARTY.txt. The Elite archive includes the JieLi and Terminus notices.
 
 The Elite uses the Felucca/SLOOP hardware platform and the OberVave SMK-37 port. The updater in the Elite archive comes from [this exact OberVave revision](https://github.com/zvenson/obervave/tree/3d7a9c28784d10eced5b33732ff8c2ba61a67a0f). Its [loader build script](https://github.com/zvenson/obervave/blob/3d7a9c28784d10eced5b33732ff8c2ba61a67a0f/tools/build.py) and [platform credits](Elite-platform-credits.md) document how to rebuild it and who contributed the hardware support.
+
+## Rebuild the browser demo
+
+The static player in `docs/` runs the C firmware in `fm1/` compiled to WebAssembly, with the audio processor and simulator runtime from [FM-1 Studio by Tim Samshuijzen](https://github.com/TimSamshuijzen/fm1studiocom/tree/04ea4e57fdf708c5b25a0d41f879902d4e05c779). The compiler runs only at build time. The FM-1 Studio components retain their GPL-3.0-only license.
+
+With Node.js 22 or later, from the Mini Maestro checkout:
+
+```sh
+git clone https://github.com/TimSamshuijzen/fm1studiocom.git ../fm1studiocom
+git -C ../fm1studiocom checkout 04ea4e57fdf708c5b25a0d41f879902d4e05c779
+node tools/build-demo.cjs ../fm1studiocom
+python3 -m http.server 8000 --directory docs
+```
+
+Open `http://localhost:8000/` to play locally. GitHub Pages serves the same files from `main`, in `/docs`.
